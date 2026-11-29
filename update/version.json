@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "3.46.2",
-  "size": 41862872,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/fabbc5b9e4949861596cedfac812a56c990f593d/update/AutoHome.apk",
-  "notes": "Mappa del layout Automotive sistemata: la freccia non finisce più sotto la barra dell'arrivo (in navigazione sta a circa 2/3, tra il cartello e la barra) e senza navigazione sta più in basso, con più strada davanti. Tolti i percorsi alternativi «Durata simile» che coprivano la mappa. Panoramica del percorso su tutta la mappa."
+  "versionCode": 152,
+  "versionName": "3.46.3",
+  "size": 24735128,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/de6cf0b9af8b7c88210bad54e39576c536eb96b0/update/AutoHome.apk",
+  "notes": "Download molto più piccolo (da 42 a 25 MB), senza togliere funzioni. Nuova voce Impostazioni › Sistema › Tempi di avvio: misura quanto impiega ogni parte ad aprirsi, per capire cosa velocizzare."
 }
