@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "3.46.4",
-  "size": 24736000,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/653fdb47419faa9b38029634d5b6e8c53ae040a2/update/AutoHome.apk",
-  "notes": "Apertura più veloce: radio, sensori e telefono Bluetooth si leggono in sottofondo e non bloccano più la schermata all'accensione. Tempi di avvio più dettagliati."
+  "versionCode": 154,
+  "versionName": "3.46.5",
+  "size": 24736832,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/ac4a4011fe48c579213cd21677b177ee64093c1b/update/AutoHome.apk",
+  "notes": "Apertura molto più veloce all'accensione: le notifiche dell'iPhone (Bluetooth) partono in sottofondo invece di bloccare la schermata per 10 secondi, e se il Bluetooth non è ancora pronto riprovano da sole."
 }
