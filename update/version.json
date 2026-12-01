@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "3.46.6",
-  "size": 24738052,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/2791c4b68a7b903ffbba4813edf7727f6849f9f9/update/AutoHome.apk",
-  "notes": "«Ok Google, portami a…» e le posizioni ricevute da altre app (WhatsApp, Contatti, browser) ora possono aprirsi in AutoHome e navigare nella sua schermata. La prima volta Android chiede con quale app aprire: scegli AutoHome e «Sempre»."
+  "versionCode": 156,
+  "versionName": "3.46.7",
+  "size": 24739876,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/d2f770a456e7a1eea87bff31ea85e9933127320a/update/AutoHome.apk",
+  "notes": "AutoHome apre anche i link di Google Maps (google.com/maps, maps.google.com, maps.app.goo.gl) e naviga nella sua schermata. Per usare «portami a…» di Gemini: disattiva l'app Maps sulla radio e, quando Android chiede con quale app aprire, scegli AutoHome e «Sempre»."
 }
