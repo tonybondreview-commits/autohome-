@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "3.46.7",
-  "size": 24739876,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/d2f770a456e7a1eea87bff31ea85e9933127320a/update/AutoHome.apk",
-  "notes": "AutoHome apre anche i link di Google Maps (google.com/maps, maps.google.com, maps.app.goo.gl) e naviga nella sua schermata. Per usare «portami a…» di Gemini: disattiva l'app Maps sulla radio e, quando Android chiede con quale app aprire, scegli AutoHome e «Sempre»."
+  "versionCode": 157,
+  "versionName": "3.47.0",
+  "size": 24743208,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/f707c91251240e610a6d8430a3da427b87d35a1f/update/AutoHome.apk",
+  "notes": "Navigazione da Gemini: dici «Ok Google, portami a Roma» e AutoHome legge la scheda «Indicazioni per Roma» di Gemini e naviga nella sua schermata. Da attivare una volta: Impostazioni › Sistema › Navigazione da Gemini › attiva «AutoHome · navigazione da Gemini». Legge solo le finestre di Gemini, non salva e non invia nulla."
 }
