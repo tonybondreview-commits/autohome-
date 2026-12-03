@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "3.48.0",
-  "size": 24744096,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/6bada3a75c5f4e5e6384c402e5b41f84262dafd0/update/AutoHome.apk",
-  "notes": "Retrocamera: immagine intera senza tagli, alta quanto lo schermo, con i sensori in una colonna più stretta. Le linee della taratura ora cadono al posto giusto (un video 1920×1080 non viene più schiacciato in 4:3). Nuova voce Impostazioni › Retrocamera › Nitidezza, se l'adattatore la permette."
+  "versionCode": 159,
+  "versionName": "3.48.1",
+  "size": 24744840,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/4861ef361d928dbee5bbfa3caef0eb05d9867a9f/update/AutoHome.apk",
+  "notes": "Retromarcia immediata: da fermo e in manovra il video della retrocamera resta pronto in sottofondo, quindi con la R l'immagine compare subito, senza il secondo di nero (Impostazioni › Retrocamera › Retrocamera pronta subito). Apertura più rapida."
 }
