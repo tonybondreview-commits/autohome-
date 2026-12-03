@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "lab-4",
-  "size": 5990498,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/3d5b335414823bbbcbd3665f6fb8a2fa5a4f4fdc/update/retrolab.apk",
-  "notes": "Prove: miniatura e luminosità dei fotogrammi che arrivano dal convertitore, interruttore per non staccare l'audio USB."
+  "versionCode": 5,
+  "versionName": "lab-5",
+  "size": 6006886,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/ee5f2903ad65b0fbcc1f4dc9451e572862c925a2/update/retrolab.apk",
+  "notes": "Linee della taratura allineate: un video 1920×1080 non viene più schiacciato in 4:3."
 }
