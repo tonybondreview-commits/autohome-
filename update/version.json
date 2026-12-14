@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "3.49.1",
-  "size": 24765812,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/c338c872f39861f7d4b07beceac88fc1993c1eef/update/AutoHome.apk",
-  "notes": "Localizzazione auto: usa il token e il repository privato della diagnostica già presenti sulla radio, quindi niente token nuovo. Si accende da Impostazioni › Localizzazione auto (iPhone) › Localizzazione attiva."
+  "versionCode": 162,
+  "versionName": "3.49.2",
+  "size": 24766508,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/deefc1f524427fa0f618b90accce8423bbf268e9/update/AutoHome.apk",
+  "notes": "Antifurto: l'avviso «Auto accesa» ora arriva a ogni accensione (anche quando la radio esce dalla sospensione), «Auto in movimento» appena l'auto parte, e se manca internet gli avvisi vengono ritentati. In Localizzazione › Stato si vede l'esito dell'ultimo avviso."
 }
