@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "3.49.2",
-  "size": 24766508,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/deefc1f524427fa0f618b90accce8423bbf268e9/update/AutoHome.apk",
-  "notes": "Antifurto: l'avviso «Auto accesa» ora arriva a ogni accensione (anche quando la radio esce dalla sospensione), «Auto in movimento» appena l'auto parte, e se manca internet gli avvisi vengono ritentati. In Localizzazione › Stato si vede l'esito dell'ultimo avviso."
+  "versionCode": 163,
+  "versionName": "3.50.0",
+  "size": 24771184,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/0ec3a2419131b0ee47e54950824ed3a232f21c82/update/AutoHome.apk",
+  "notes": "App iPhone: «Manda all'auto» (la destinazione scelta sul telefono parte da sola sulla radio, anche alla prossima accensione) e diario dei viaggi (ogni viaggio con km, durata, velocità e percorso, visibile nell'app). Serve la localizzazione attiva."
 }
