@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "3.49.0",
-  "size": 24765348,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/22fc7b7e98ce9a45cb1c525760f0b5e6694c0d6a/update/AutoHome.apk",
-  "notes": "Nuovo: Localizzazione auto per l'iPhone (Impostazioni › Localizzazione auto). La radio manda la posizione a un tuo repository GitHub privato; dall'iPhone vedi dov'è l'auto, attivi l'antifurto e chiedi posizione, diretta, foto dalla retrocamera, sirena o messaggio. Serve un token GitHub limitato a quel repository."
+  "versionCode": 161,
+  "versionName": "3.49.1",
+  "size": 24765812,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/c338c872f39861f7d4b07beceac88fc1993c1eef/update/AutoHome.apk",
+  "notes": "Localizzazione auto: usa il token e il repository privato della diagnostica già presenti sulla radio, quindi niente token nuovo. Si accende da Impostazioni › Localizzazione auto (iPhone) › Localizzazione attiva."
 }
