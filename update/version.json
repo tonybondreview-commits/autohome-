@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "3.48.1",
-  "size": 24744840,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/4861ef361d928dbee5bbfa3caef0eb05d9867a9f/update/AutoHome.apk",
-  "notes": "Retromarcia immediata: da fermo e in manovra il video della retrocamera resta pronto in sottofondo, quindi con la R l'immagine compare subito, senza il secondo di nero (Impostazioni › Retrocamera › Retrocamera pronta subito). Apertura più rapida."
+  "versionCode": 160,
+  "versionName": "3.49.0",
+  "size": 24765348,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/22fc7b7e98ce9a45cb1c525760f0b5e6694c0d6a/update/AutoHome.apk",
+  "notes": "Nuovo: Localizzazione auto per l'iPhone (Impostazioni › Localizzazione auto). La radio manda la posizione a un tuo repository GitHub privato; dall'iPhone vedi dov'è l'auto, attivi l'antifurto e chiedi posizione, diretta, foto dalla retrocamera, sirena o messaggio. Serve un token GitHub limitato a quel repository."
 }
