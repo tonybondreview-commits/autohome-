@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "3.51.1",
-  "size": 24774028,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/1d9729fda1c9c038b21783460ed08adcff9f3eb7/update/AutoHome.apk",
-  "notes": "Antifurto: l'avviso «Auto accesa» ora arriva anche quando la radio si risveglia senza il segnale di chiave inserita; l'avviso parte su entrambi gli argomenti ntfy (app e radio)."
+  "versionCode": 166,
+  "versionName": "3.51.2",
+  "size": 24774056,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/27d413ea7e3e1c89ec642fb16432fd75e8456076/update/AutoHome.apk",
+  "notes": "Scheda «Dove vuoi andare?» più compatta: una sola riga con Casa e Lavoro come icone."
 }
