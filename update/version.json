@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "3.52.0",
-  "size": 27675082,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/c27f3d5fabd83750bb8c9dc8292a6a919e188f68/update/AutoHome.apk",
-  "notes": "Nuovo stile mappa «Mapbox · Navigation 2026» da provare (Impostazioni → mappa): corsie, 3D, giorno/notte e modalità guida in navigazione. SDK Mapbox aggiornato."
+  "versionCode": 168,
+  "versionName": "3.52.1",
+  "size": 27675058,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/e182f844a307a8ba47c9d28ee0d66e22a8ee0f4a/update/AutoHome.apk",
+  "notes": "Stile «Mapbox · Navigation 2026»: facciate 3D degli edifici, icone dei monumenti e strade più larghe."
 }
