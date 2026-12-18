@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "3.52.1",
-  "size": 27675058,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/e182f844a307a8ba47c9d28ee0d66e22a8ee0f4a/update/AutoHome.apk",
-  "notes": "Stile «Mapbox · Navigation 2026»: facciate 3D degli edifici, icone dei monumenti e strade più larghe."
+  "versionCode": 169,
+  "versionName": "3.52.2",
+  "size": 27675862,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/1386f5a5d5f9b541d618281ede9486220b631ae6/update/AutoHome.apk",
+  "notes": "Automotive: in navigazione le schede di destra si spostano con un'animazione (svolta blu con corsie, arrivo con barra di avanzamento, velocità, meteo, musica). Cartello del limite vero sulla mappa. Scheda meteo al posto dell'auto. Mappa più vicina e freccia blu grande come cursore."
 }
