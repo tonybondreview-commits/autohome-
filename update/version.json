@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "3.54.0",
-  "size": 28265709,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/4cf2f1b346812284ae54ee7d4eac181501ef2b06/update/AutoHome.apk",
-  "notes": "Radio online dentro AutoHome: tasto Radio nel layout Moderno (oppure Sorgente › Radio online nel player). Stazioni italiane, generi e ricerca, preferite con la stellina, brano in onda quando la stazione lo trasmette, avanti e indietro tra le stazioni anche dal volante. All'accensione riparte l'ultima stazione se era quella in ascolto. Serve internet (hotspot del telefono). Contiene anche le correzioni della 3.53.1 per il blocco del layout Moderno."
+  "versionCode": 175,
+  "versionName": "3.54.1",
+  "size": 28265837,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/e566e3ad02c7a4709e452ed02447c999b5a50ecf/update/AutoHome.apk",
+  "notes": "Corretto il blocco all'avvio del layout Moderno (il nuovo player non trovava i tasti avanti e indietro). Dopo un blocco col layout Moderno o CarPlay non si spengono più Mapbox e la telecamera USB. Radio online come nella 3.54.0."
 }
