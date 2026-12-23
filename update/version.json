@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "3.52.4",
-  "size": 27677966,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/05bc38a6499edf17c4abbf91a061115ff67acfd6/update/AutoHome.apk",
-  "notes": "La musica riparte da sola quando accendi l'auto: AutoHome ricorda l'ultima sorgente ascoltata davvero (Spotify sulla radio o Bluetooth dell'iPhone) e fa ripartire quella. Spotify viene avviato con più tentativi anche a radio appena accesa. I passaggi si vedono nel Registro accensione."
+  "versionCode": 172,
+  "versionName": "3.53.0",
+  "size": 27691483,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/7f96158d64c9f86305ef5ffcb713c603d6add714/update/AutoHome.apk",
+  "notes": "Nuovo layout «Moderno» (Impostazioni › Layout): menu a sinistra con Home, Mappa, Musica, Radio, Auto e App; riquadri arrotondati scuri; in navigazione la mappa prende tutto lo schermo con la barra della musica in basso. Nuovo player per tutte le sorgenti (Spotify, Bluetooth e le altre app): scelta della sorgente, tasto per aprire l'app, tre viste (copertina, player e coda, solo coda) e comandi grandi."
 }
