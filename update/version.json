@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "3.53.0",
-  "size": 27691483,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/7f96158d64c9f86305ef5ffcb713c603d6add714/update/AutoHome.apk",
-  "notes": "Nuovo layout «Moderno» (Impostazioni › Layout): menu a sinistra con Home, Mappa, Musica, Radio, Auto e App; riquadri arrotondati scuri; in navigazione la mappa prende tutto lo schermo con la barra della musica in basso. Nuovo player per tutte le sorgenti (Spotify, Bluetooth e le altre app): scelta della sorgente, tasto per aprire l'app, tre viste (copertina, player e coda, solo coda) e comandi grandi."
+  "versionCode": 173,
+  "versionName": "3.53.1",
+  "size": 27693555,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/2c4e13278da080f6f6afeecc7a760f4a3cde7d1e/update/AutoHome.apk",
+  "notes": "Corretto il blocco col layout Moderno: se il motore delle pagine si chiude AutoHome non si blocca più e torna al layout Mappa. Al primo avvio torna il layout Mappa (il Moderno si riprova da Impostazioni › Layout). Tasto Radio: al primo tocco scegli quale app aprire, anche una radio FM online (si cambia da Impostazioni › Musica)."
 }
