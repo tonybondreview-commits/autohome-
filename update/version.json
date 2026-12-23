@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "3.54.1",
-  "size": 28265837,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/e566e3ad02c7a4709e452ed02447c999b5a50ecf/update/AutoHome.apk",
-  "notes": "Corretto il blocco all'avvio del layout Moderno (il nuovo player non trovava i tasti avanti e indietro). Dopo un blocco col layout Moderno o CarPlay non si spengono più Mapbox e la telecamera USB. Radio online come nella 3.54.0."
+  "versionCode": 176,
+  "versionName": "3.55.0",
+  "size": 28273409,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/888730bf33ce4f7d69414c3e06f8b26563165969/update/AutoHome.apk",
+  "notes": "Layout Moderno: mappa più grande, player compatto e card in basso a destra che si cambia con un tocco (auto, meteo, autovelox). Nuova retrocamera con la scheda dei sensori. Schermata Auto con fino a 12 dati OBD, lettura degli errori e tasto per collegare l'adattatore. All'accensione la musica riprova più a lungo e apre Spotify se non risponde; in Impostazioni si sceglie quale musica far ripartire. Con la radio accesa la Home non mostra più Spotify."
 }
