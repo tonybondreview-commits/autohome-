@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "3.53.1",
-  "size": 27693555,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/2c4e13278da080f6f6afeecc7a760f4a3cde7d1e/update/AutoHome.apk",
-  "notes": "Corretto il blocco col layout Moderno: se il motore delle pagine si chiude AutoHome non si blocca più e torna al layout Mappa. Al primo avvio torna il layout Mappa (il Moderno si riprova da Impostazioni › Layout). Tasto Radio: al primo tocco scegli quale app aprire, anche una radio FM online (si cambia da Impostazioni › Musica)."
+  "versionCode": 174,
+  "versionName": "3.54.0",
+  "size": 28265709,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/4cf2f1b346812284ae54ee7d4eac181501ef2b06/update/AutoHome.apk",
+  "notes": "Radio online dentro AutoHome: tasto Radio nel layout Moderno (oppure Sorgente › Radio online nel player). Stazioni italiane, generi e ricerca, preferite con la stellina, brano in onda quando la stazione lo trasmette, avanti e indietro tra le stazioni anche dal volante. All'accensione riparte l'ultima stazione se era quella in ascolto. Serve internet (hotspot del telefono). Contiene anche le correzioni della 3.53.1 per il blocco del layout Moderno."
 }
