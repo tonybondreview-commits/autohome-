@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "3.55.0",
-  "size": 28273409,
-  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/888730bf33ce4f7d69414c3e06f8b26563165969/update/AutoHome.apk",
-  "notes": "Layout Moderno: mappa più grande, player compatto e card in basso a destra che si cambia con un tocco (auto, meteo, autovelox). Nuova retrocamera con la scheda dei sensori. Schermata Auto con fino a 12 dati OBD, lettura degli errori e tasto per collegare l'adattatore. All'accensione la musica riprova più a lungo e apre Spotify se non risponde; in Impostazioni si sceglie quale musica far ripartire. Con la radio accesa la Home non mostra più Spotify."
+  "versionCode": 177,
+  "versionName": "3.56.0",
+  "size": 28275481,
+  "apk": "https://raw.githubusercontent.com/tonybondreview-commits/autohome-/b703dc99bcc7af390110f3c6fe09f926430749bd/update/AutoHome.apk",
+  "notes": "Layout Moderno: arriva la modalità giorno, con schede bianche e accento blu, anche per musica, radio, app e retrocamera. Ora segue il tema scelto in Impostazioni (automatico, fari, giorno o notte). La versione notte resta uguale."
 }
